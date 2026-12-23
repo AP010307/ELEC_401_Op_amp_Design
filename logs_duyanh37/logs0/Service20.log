@@ -1,0 +1,143 @@
+\# Program start time:     UTC 2026.12.21 03:12:11.823
+\# Local time: PST (UTC-07:00) 2026.12.20 20:12:11.823
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 04/22/2025 22:42 (sjfhw318) $
+\o Hierarchy:		/ubc/ece/data/cmc2/tools/cadence/IC23.10.140_lnx86/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR14.32  (64-bit addresses)
+\# Command line:	/CMC/tools/cadence/IC23.10.140_lnx86/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost ssh-soc.ece.ubc.ca -beanport 11550 -beanbinlog  -beanLogFile /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/amps_Service20.log -mpssession virtuoso3087900 -mpshost ssh-soc.ece.ubc.ca -davinciService DaVinciService_3087900_1797809919 -scopedPid 3087900 -axlSession fnxSession4 -axlServiceIdFlag 20 -uuid 75f33040-2f84-4179-8d38-2e36dea8c985 -heartbeat /dev/shm/swift-heartbeat.8uc49C6eEn -log /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service20.log -adeBrokerAddress ssh-soc.ece.ubc.ca:39423 -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D71EAD85DCF31D2257DA19F429F28CF2239F9DE4DC837867966E3A12FFC06BC4D66E38F1FFC06BC4D0DCB1616650FD76500001E43 -interactive -offlineExprEval -upfrontMode -fenixMode assembler -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
+\# Host name (type):	ssh-soc.ece.ubc.ca (x86_64)
+\# Operating system:	Linux 4.18.0-553.186.1.el8_10.x86_64 #1 SMP Wed Nov 11 17:21:17 EST 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:5974 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        742 MB
+\# Available memory:	     94,646 MB
+\# System memory:	    129,927 MB
+\# Maximum memory size:	    129,361 MB
+\# Max mem available:	     94,822 MB
+\# Initial memory used:	        176 MB
+\#        process size:	      1,721 MB
+\# Thread usage limits (effective/default):	maxthreads 257329/257329 maxload 16.00/16.00
+\# Qt version:		5.15.9
+\# Window Manager:	other
+\# User Name:		duyanh37
+\o Working Directory:	ssh-soc.ece.ubc.ca:/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project
+\# Process Id:		179915
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading oasis.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\# Memory report: using         313 MB, process size 1,907 MB at UTC 2026.12.21 03:12:14.291
+\o *Info*    Exporting services from client ... 
+\o 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00333) License program mode is LSCS.
+\# [20:12:11.165690] Configured Lic search path (23.02-s006): 6055@cadconnect.ece.ubc.ca:7055@cadconnect.ece.ubc.ca
+\o INFO (ELI-00302) Connecting to parent process (session=virtuoso3087900, host=ssh-soc.ece.ubc.ca). Connection mode is LSCS. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
+\o INFO (ELI-00304) The registration of the child 179915 within 90 seconds is being processed...
+\o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
+\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
+\o // 
+\o // 
+\o //          The Cadence GPDK045 
+\o //          45nm CMOS 11M/2P Generic PDK 
+\o //            gpdk045   v6.0: The Virtuoso technology library 
+\o //            gsclib045 v4.4: The multi-Vt standard cell library set 
+\o //            giolib045 v3.3: The IO and bondpad cells library 
+\o // 
+\o // 
+\o END OF SKILL CUSTOMIZATION
+\o END OF Cadence BINDKEY CUSTOMIZATION
+\o END OF USER CUSTOMIZATION
+\o //
+\o //  Calibre Skill Interface * (v2023.2_35.23) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\o Calibre Skill Interface not loaded.
+\w 
+\w )
+\w ^
+\w PARSER WARNING at line 105 column 1 of file .cdsinit
+\w *WARNING* (Parser): extra ')' ignored
+\o END OF Calibre CUSTOMIZATION
+\p > 
+\o Loading le.cxt 
+\o Loading tilp.cxt 
+\o Loading validator.cxt 
+\o Loading vrf.cxt 
+\o Loading multiTechPlugin.cxt 
+\o Loading exportDie.cxt 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\# The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 179915' to open it when Virtuoso freezes.
+\# (PerfDiag): Use backtrace from GLIBC.
+\i _axlRunServices()
+\o Loading simui.cxt 
+\o [2026-12-20 20:12:18.023 -0700] [PROCESS] [cadence.virtuoso.ade.services] - Netlist Service has successfully started. Waiting for incoming messages ... {"jobid": "20", "hostname": "ssh-soc.ece.ubc.ca", "processid": 179915, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service20.log"}
+\# Available memory:         94,409 MB at UTC 2026.12.21 03:12:22.071
+\# Memory report: Maximum memory size now 94,849 MB at UTC 2026.12.21 03:12:22.071
+\# Thread usage report: 11 active threads, active load 1.40 at UTC 2026.12.21 03:12:22.071
+\# Memory report: using         441 MB, process size 2,421 MB at UTC 2026.12.21 03:12:22.071
+\o [2026-12-20 20:17:20.427 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Netlist Service process exits. {"jobid": "20", "hostname": "ssh-soc.ece.ubc.ca", "processid": 179915, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service20.log"}
+\o Loading vdsil.cxt 
+\# Lic Summary:
+\# [20:17:21.461328] Cdslmd servers:6055@cadconnect.ece.ubc.ca:7055@cadconnect.ece.ubc.ca
+\# [20:17:21.461344] Feature usage summary:
+\# Memory report: on exit            433 MB, process size 2,413 MB at UTC 2026.12.21 03:17:21.461
+\# Memory report: peak usage         441 MB, process size 2,421 MB

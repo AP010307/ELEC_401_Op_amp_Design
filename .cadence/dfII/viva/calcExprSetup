@@ -1,0 +1,2 @@
+artistResMgrCalcExprSetup("true" "plot" "E2" "db20((VF("/vout_p")-VF("/vout_n"))/(VF("/vin_p")-VF("/vin_n")))")
+artistResMgrCalcExprSetup("true" "plot" "E3" "phaseDegUnwrapped(((VF("/vout_p")-VF("/vout_n"))/(VF("/vin_p")-VF("/vin_n"))))")

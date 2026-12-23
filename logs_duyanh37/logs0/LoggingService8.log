@@ -1,0 +1,9 @@
+[Logging Service: 8]
+[2026-12-20 15:49:07.212 -0700] [INFO] [cadence.virtuoso.ade.loggingservice] - HistoryRecorderManager init {"dbBasePath": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/nmos_sweep/maestro/results/maestro"}
+[2026-12-20 15:49:07.212 -0700] [INFO] [cadence.virtuoso.ade.loggingservice] - useGRPC grpc service... {"brokerAddress": "ssh-soc.ece.ubc.ca:42069", "serviceName": "DaVinciService_2433745_1797803044", "axlSession": "fnxSession2"}
+[2026-12-20 15:49:07.212 -0700] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service has successfully started. Waiting for incoming messages ... {"hostname": "ssh-soc.ece.ubc.ca", "processid": 2850801, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/LoggingService8.log"}
+[2026-12-20 15:49:07.226 -0700] [INFO] [cadence.virtuoso.ade.loggingservice] - logging service gRPC started {"listening address": "ssh-soc.ece.ubc.ca:33955"}
+[2026-12-20 16:27:12.712 -0700] [INFO] [cadence.virtuoso.ade.loggingservice] - Got exit signal in processControlMessage. Will exit. {}
+[2026-12-20 16:27:13.716 -0700] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Current memory used: 58.0156 MBytes, peak memory used: 58.1680 MBytes {"hostname": "ssh-soc.ece.ubc.ca", "processid": 2850801, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/LoggingService8.log"}
+[2026-12-20 16:27:13.716 -0700] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Stopping Logging Service process. {"hostname": "ssh-soc.ece.ubc.ca", "processid": 2850801, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/LoggingService8.log"}
+[2026-12-20 16:27:13.716 -0700] [PROCESS] [cadence.virtuoso.ade.loggingservice] - Logging Service stop!!!! {"hostname": "ssh-soc.ece.ubc.ca", "processid": 2850801, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/LoggingService8.log"}

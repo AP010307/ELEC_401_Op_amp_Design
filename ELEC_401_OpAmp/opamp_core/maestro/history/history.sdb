@@ -1,0 +1,136 @@
+<?xml version="1.0"?>
+<setupdb version="7">history
+	<active>Active Setup</active>
+	<history>History
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.22
+			<timestamp>Dec 22 18:43:08 2026</timestamp>
+			<uuid>{535fe184-a7f8-4796-b12b-14d6023a6955}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.23
+			<timestamp>Dec 22 18:48:49 2026</timestamp>
+			<uuid>{d69f5652-5e4b-4c7a-864e-30e08376cc87}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.24
+			<timestamp>Dec 22 19:14:49 2026</timestamp>
+			<uuid>{d0a3c42a-9947-4e4e-a348-66aeba04eae7}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.25
+			<timestamp>Dec 22 19:22:29 2026</timestamp>
+			<uuid>{57795f06-7cb9-4a67-aa99-dcbb802c462e}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.26
+			<timestamp>Dec 22 19:26:46 2026</timestamp>
+			<uuid>{82792c23-1f61-4186-b6d5-17b22e1cf1ca}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.27
+			<timestamp>Dec 22 19:32:04 2026</timestamp>
+			<uuid>{faef1abc-2116-4c17-8028-1a5939da5537}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.28
+			<timestamp>Dec 22 19:34:12 2026</timestamp>
+			<uuid>{cc2ecb23-1537-48f6-9b00-a1651784063e}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.29
+			<timestamp>Dec 22 19:45:47 2026</timestamp>
+			<uuid>{41fd8196-2611-4944-9973-a0c220c613b7}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.30
+			<timestamp>Dec 22 19:53:32 2026</timestamp>
+			<uuid>{479fa67f-c986-4236-892d-eaaf326d633e}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.31
+			<timestamp>Dec 22 20:02:18 2026</timestamp>
+			<uuid>{ae77557c-eac6-4025-8bbf-85e456a28b77}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/ELEC_401_OpAmp/opamp_core/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+			<historyPsfSize>Not Computed</historyPsfSize>
+		</historyentry>
+	</history>
+</setupdb>

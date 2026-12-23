@@ -1,0 +1,870 @@
+\# Program start time:     UTC 2026.12.20 21:46:26.283
+\# Local time: PST (UTC-07:00) 2026.12.20 14:46:26.283
+\o Program:		@(#)$CDS: Virtuoso Studio version IC23.1-64b 04/22/2025 22:42 (sjfhw318) $
+\o Hierarchy:		/ubc/ece/data/cmc2/tools/cadence/IC23.10.140_lnx86/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR14.32  (64-bit addresses)
+\# Command line:	/CMC/tools/cadence/IC23.10.140_lnx86/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost ssh-soc.ece.ubc.ca -beanport 11514 -beanbinlog  -beanLogFile /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/amps_Service3.log -mpssession virtuoso2433745 -mpshost ssh-soc.ece.ubc.ca -davinciService DaVinciService_2433745_1797803044 -scopedPid 2433745 -axlSession fnxSession1 -axlServiceIdFlag 3 -uuid cdfb5cd0-3694-4469-8b62-cf568c0e0189 -heartbeat /dev/shm/swift-heartbeat.rYW5zk346A -log /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log -adeBrokerAddress ssh-soc.ece.ubc.ca:42069 -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D71EAD85DCF31D2257DA19F429F28CF2239F9DE4DC837867966E3A12FFC06BC4D66E38F1FFC06BC4D0DCBC3B0B0A9D76500001E68 -interactive -offlineExprEval -upfrontMode -fenixMode assembler -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
+\# Host name (type):	ssh-soc.ece.ubc.ca (x86_64)
+\# Operating system:	Linux 4.18.0-553.186.1.el8_10.x86_64 #1 SMP Wed Nov 11 17:21:17 EST 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:5343 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        756 MB
+\# Available memory:	     96,729 MB
+\# System memory:	    129,927 MB
+\# Maximum memory size:	    129,347 MB
+\# Max mem available:	     96,905 MB
+\# Initial memory used:	        176 MB
+\#        process size:	      1,721 MB
+\# Thread usage limits (effective/default):	maxthreads 257329/257329 maxload 16.00/16.00
+\# Qt version:		5.15.9
+\# Window Manager:	other
+\# User Name:		duyanh37
+\o Working Directory:	ssh-soc.ece.ubc.ca:/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project
+\# Process Id:		2485609
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading im.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading layers.cxt 
+\o Loading drv.cxt 
+\o Loading ams.cxt 
+\o Loading oasis.cxt 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Loading socket.cxt 
+\o Loading analog.cxt 
+\o Loading par.cxt 
+\o Loading asimenv.cxt 
+\o Loading alvs.cxt 
+\o Loading caa.cxt 
+\o Loading amps.cxt 
+\o Loading adexlCore.cxt 
+\o Loading adexl.cxt 
+\# Memory report: using         313 MB, process size 1,907 MB at UTC 2026.12.20 21:46:28.405
+\o *Info*    Exporting services from client ... 
+\o 
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\o Loading sipLayout.cxt 
+\o Loading viva.cxt 
+\o Loading diagCenter.cxt 
+\o INFO (ELI-00333) License program mode is LSCS.
+\# [14:46:26.165818] Configured Lic search path (23.02-s006): 6055@cadconnect.ece.ubc.ca:7055@cadconnect.ece.ubc.ca
+\o INFO (ELI-00302) Connecting to parent process (session=virtuoso2433745, host=ssh-soc.ece.ubc.ca). Connection mode is LSCS. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
+\o INFO (ELI-00304) The registration of the child 2485609 within 90 seconds is being processed...
+\o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
+\o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
+\o // 
+\o // 
+\o //          The Cadence GPDK045 
+\o //          45nm CMOS 11M/2P Generic PDK 
+\o //            gpdk045   v6.0: The Virtuoso technology library 
+\o //            gsclib045 v4.4: The multi-Vt standard cell library set 
+\o //            giolib045 v3.3: The IO and bondpad cells library 
+\o // 
+\o // 
+\o END OF SKILL CUSTOMIZATION
+\o END OF Cadence BINDKEY CUSTOMIZATION
+\o END OF USER CUSTOMIZATION
+\o //
+\o //  Calibre Skill Interface * (v2023.2_35.23) *
+\o //
+\o //                         Copyright Siemens 1996-2020     
+\o //                             All Rights Reserved.
+\o //         THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+\o //            WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION
+\o //              OR ITS LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+\o //
+\o //
+\o Calibre Skill Interface not loaded.
+\w 
+\w )
+\w ^
+\w PARSER WARNING at line 105 column 1 of file .cdsinit
+\w *WARNING* (Parser): extra ')' ignored
+\o END OF Calibre CUSTOMIZATION
+\p > 
+\o Loading le.cxt 
+\o Loading tilp.cxt 
+\o Loading validator.cxt 
+\o Loading vrf.cxt 
+\o Loading multiTechPlugin.cxt 
+\o Loading exportDie.cxt 
+\# Loading perfDiag...
+\# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
+\# The Health Monitor tool is installed. You can access it from CIW - Tools - Diagnostic Center or use the shell command 'cdsPerfDiag -p 2485609' to open it when Virtuoso freezes.
+\# (PerfDiag): Use backtrace from GLIBC.
+\i _axlRunServices()
+\o Loading simui.cxt 
+\o [2026-12-20 14:46:31.858 -0700] [PROCESS] [cadence.virtuoso.ade.services] - Netlist Service has successfully started. Waiting for incoming messages ... {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\# Memory report: using         441 MB, process size 2,421 MB at UTC 2026.12.20 21:46:35.906
+\# Available memory:         96,672 MB at UTC 2026.12.20 21:46:38.626
+\# Memory report: Maximum memory size now 97,112 MB at UTC 2026.12.20 21:46:38.626
+\# Thread usage report: 11 active threads, active load 1.40 at UTC 2026.12.20 21:46:38.626
+\o [2026-12-20 14:46:38.626 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 0, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "6558", "category": "point-netlist"}
+\# Unzipping history /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/pmos_sweep/maestro/history/Interactive.0.zip::historyData.sdb
+\o Loading vqp.cxt 
+\o Loading vdsil.cxt 
+\o *Warning* AXL Context Manager : job 3 is already registered. 
+\o 
+\o Loading hdlPkg.cxt 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = ELEC_401_OpAmp
+\o 	Cell         = pmos_sweep
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = Interactive.0
+\o 	Results DB   = /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0.rdb
+\o 	Results Dir  = /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/1/ELEC_401_OpAmp_pmos_sweep_1
+\o 	Results Loc  = /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro
+\o 	Project Dir  = /ubc/ece/home/ugrads/d/duyanh37/simulation
+\o 	Setup DB loc = /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/pmos_sweep/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\o Loading gpdk045/libInit.il ...
+\o 	Loading gpdk045/loadCxt.ile ... done!
+\o 	Loading context 'gpdk045' from library 'gpdk045' ... done!
+\o 	Loading context 'pdkUtils' from library 'gpdk045' ... done!
+\o 	Loading gpdk045/gpdk045_customFilter.il ... done!
+\o 	Loading gpdk045/libInitCustomExit.il ... 
+\o 	Loading Environment Settings ...
+\o 	Loading Model Management File ...
+\o Loading spectrei.cxt 
+\o Loading devCheck.cxt 
+\o Loading relXpert.cxt 
+\o Loading hspiceD.cxt 
+\o Loading spectreinl.cxt 
+\o Loading UltraSim.cxt 
+\o Loading msgHandler.cxt 
+\o Loading AMSOSS.cxt 
+\o Loading AMS.cxt 
+\o 	Loading gpdk045/gpdk045_PDKRegistrations.il ... done!
+\o 	Initializing EAD
+\o 
+\o   *************************************************************           
+\o   *              Cadence Design Systems, Inc.                 *           
+\o   *                                                           *           
+\o   *                    Generic 45nm PDK                       *           
+\o   *                        (gpdk045)                          *           
+\o   *                                                           *           
+\o   *************************************************************           
+\o 	
+\o 
+\o 	VERSION: 6.0 (09-September-2019)
+\o 
+\o done!
+\o Loaded gpdk045/libInit.il successfully!
+\# Unzipping history /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/pmos_sweep/maestro/history/Interactive.0.zip::historyData.sdb
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o Loading elec.cxt 
+\o [2026-12-20 14:46:41.763 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Setting dspf2adeEnabled on oasis_session in _axlRunTestNetlister {"jobid": "3", "history": "Interactive.0", "point": 0, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "isDspf2ADEEnabled": false}
+\o [2026-12-20 14:46:41.763 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started preparing netlist {"jobid": "3", "history": "Interactive.0", "point": 0, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "testnameKey": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "design-netlist"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "{From/To}Linear:0:0.05:1.2{From/To}"
+\o Loading monte.cxt 
+\o Reusing AHDL Data dir
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/psf/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o generate netlist...
+\o Loading hnlInit.cxt 
+\o Loading seCore.cxt 
+\# [14:46:42.314608] Periodic Lic check successful
+\# [14:46:42.314610] Feature usage summary:
+\o Begin Incremental Netlisting Dec 20 14:46:42 2026
+\o Loading json.cxt 
+\o End netlisting Dec 20 14:46:42 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:    4
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:46:43.396 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished preparing netlist {"jobid": "3", "history": "Interactive.0", "point": 0, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "testnameKey": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "design-netlist"}
+\o [2026-12-20 14:46:45.451 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 1, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "10527", "category": "point-netlist"}
+\o [2026-12-20 14:46:45.452 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 1, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables30".
+\o To save future changes, copy variables to cellView before exiting.
+\# Unzipping history /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/pmos_sweep/maestro/history/Interactive.0.zip::historyData.sdb
+\o *Warning* AXL Context Manager : job 3 is already registered. 
+\o 
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = ELEC_401_OpAmp
+\o 	Cell         = pmos_sweep
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = Interactive.0
+\o 	Results DB   = /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0.rdb
+\o 	Results Dir  = /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/1/ELEC_401_OpAmp_pmos_sweep_1
+\o 	Results Loc  = /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro
+\o 	Project Dir  = /ubc/ece/home/ugrads/d/duyanh37/simulation
+\o 	Setup DB loc = /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/pmos_sweep/maestro
+\o 	File Encoding = 0
+\o 
+\o 
+\# Memory report: using         541 MB, process size 2,523 MB at UTC 2026.12.20 21:46:46.111
+\# Unzipping history /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/pmos_sweep/maestro/history/Interactive.0.zip::historyData.sdb
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o [2026-12-20 14:46:46.153 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 1, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o Setting var vsg = "0"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/1/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/1/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:46:47.521 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 1, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:46:47.522 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 1, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:46:48.526 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 2, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "15724", "category": "point-netlist"}
+\o [2026-12-20 14:46:48.527 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 2, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:46:48.548 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 2, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.05"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/2/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/2/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:46:49.566 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 2, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:46:49.567 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 2, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:46:50.574 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 3, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "18161", "category": "point-netlist"}
+\o [2026-12-20 14:46:50.574 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 3, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:46:50.595 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 3, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.1"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/3/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/3/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:46:51.536 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 3, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:46:51.536 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 3, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:46:52.540 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 4, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "20597", "category": "point-netlist"}
+\o [2026-12-20 14:46:52.541 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 4, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:46:52.561 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 4, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.15"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/4/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/4/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:46:53.595 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 4, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:46:53.596 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 4, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:46:54.598 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 5, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "23034", "category": "point-netlist"}
+\o [2026-12-20 14:46:54.598 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 5, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:46:54.621 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 5, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.2"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/5/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/5/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:46:55.522 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 5, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:46:55.522 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 5, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:46:56.526 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 6, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "25470", "category": "point-netlist"}
+\o [2026-12-20 14:46:56.526 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 6, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:46:56.548 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 6, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.25"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/6/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/6/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:46:57.441 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 6, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:46:57.442 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 6, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:46:58.446 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 7, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "27907", "category": "point-netlist"}
+\o [2026-12-20 14:46:58.446 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 7, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:46:58.467 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 7, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.3"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/7/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/7/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:46:59.319 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 7, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:46:59.320 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 7, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:00.322 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 8, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "30343", "category": "point-netlist"}
+\o [2026-12-20 14:47:00.322 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 8, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:00.366 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 8, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.35"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/8/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/8/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:01.467 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 8, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:01.467 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 8, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:02.474 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 9, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "32780", "category": "point-netlist"}
+\o [2026-12-20 14:47:02.474 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 9, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:02.515 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 9, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.4"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/9/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/9/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:03.370 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 9, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:03.371 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 9, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:04.374 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 10, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "35216", "category": "point-netlist"}
+\o [2026-12-20 14:47:04.374 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 10, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:04.394 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 10, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.45"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/10/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/10/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:05.244 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 10, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:05.245 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 10, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:06.251 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 11, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "37660", "category": "point-netlist"}
+\o [2026-12-20 14:47:06.251 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 11, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:06.275 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 11, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.5"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/11/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/11/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:07.248 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 11, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:07.250 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 11, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:08.256 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 12, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "40103", "category": "point-netlist"}
+\o [2026-12-20 14:47:08.257 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 12, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:08.276 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 12, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.55"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/12/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/12/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:09.201 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 12, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:09.202 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 12, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:10.214 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 13, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "42547", "category": "point-netlist"}
+\o [2026-12-20 14:47:10.215 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 13, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:10.242 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 13, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.6"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/13/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/13/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:11.461 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 13, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:11.462 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 13, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:12.467 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 14, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "44990", "category": "point-netlist"}
+\o [2026-12-20 14:47:12.467 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 14, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:12.486 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 14, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.65"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/14/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/14/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:13.338 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 14, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:13.339 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 14, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:14.342 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 15, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "47434", "category": "point-netlist"}
+\o [2026-12-20 14:47:14.342 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 15, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:14.365 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 15, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.7"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/15/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/15/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:15.208 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.5469 MBytes, peak memory used: 901.5469 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 15, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:15.209 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 15, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:16.219 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 16, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "49877", "category": "point-netlist"}
+\o [2026-12-20 14:47:16.220 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 16, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:16.251 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 16, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.75"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/16/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/16/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:17.155 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 901.9766 MBytes, peak memory used: 901.9766 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 16, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:17.155 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 16, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:18.162 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 17, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "52321", "category": "point-netlist"}
+\o [2026-12-20 14:47:18.162 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 17, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:18.183 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 17, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.8"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/17/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/17/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:19.051 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 902.4922 MBytes, peak memory used: 902.4922 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 17, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:19.052 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 17, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:20.057 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 18, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "54764", "category": "point-netlist"}
+\o [2026-12-20 14:47:20.057 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 18, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:20.089 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 18, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.85"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/18/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/18/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:21.008 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 903.0078 MBytes, peak memory used: 903.0078 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 18, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:21.009 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 18, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:22.014 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 19, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "57208", "category": "point-netlist"}
+\o [2026-12-20 14:47:22.014 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 19, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:22.034 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 19, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.9"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/19/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/19/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:22.940 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 903.5234 MBytes, peak memory used: 903.5234 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 19, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:22.941 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 19, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:23.945 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 20, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "59651", "category": "point-netlist"}
+\o [2026-12-20 14:47:23.945 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 20, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:23.978 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 20, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "0.95"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/20/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/20/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:24.914 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 904.2969 MBytes, peak memory used: 904.2969 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 20, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:24.915 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 20, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:25.921 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 21, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "62095", "category": "point-netlist"}
+\o [2026-12-20 14:47:25.921 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 21, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:25.943 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 21, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "1"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/21/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/21/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:26.867 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 904.2969 MBytes, peak memory used: 904.2969 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 21, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:26.868 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 21, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:27.874 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 22, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "64536", "category": "point-netlist"}
+\o [2026-12-20 14:47:27.875 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 22, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:27.901 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 22, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "1.05"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/22/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/22/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:28.797 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 904.2969 MBytes, peak memory used: 904.2969 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 22, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:28.798 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 22, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:29.805 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 23, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "66980", "category": "point-netlist"}
+\o [2026-12-20 14:47:29.805 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 23, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:29.830 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 23, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "1.1"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/23/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/23/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:30.719 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 904.2969 MBytes, peak memory used: 904.2969 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 23, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:30.720 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 23, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:31.730 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 24, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "69423", "category": "point-netlist"}
+\o [2026-12-20 14:47:31.730 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 24, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:31.755 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 24, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "1.15"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/24/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/24/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:32.676 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 904.2969 MBytes, peak memory used: 904.2969 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 24, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:32.677 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 24, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:47:33.679 -0700] [EVENT] [cadence.virtuoso.ade.services.netlister] - NewPoint {"jobid": "3", "history": "Interactive.0", "point": 25, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "NewPoint", "EventSource": "Netlist Service", "HistoryName": "Interactive.0", "logFile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log", "logFileSize": "71867", "category": "point-netlist"}
+\o [2026-12-20 14:47:33.680 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Started netlisting {"jobid": "3", "history": "Interactive.0", "point": 25, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "start", "category": "point-netlist"}
+\o [2026-12-20 14:47:33.703 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Reading the results database to access variable values for the preparation of quick plot data. If you do not want to save quick plot data, set the quickPlotGlobalWriteDisable environment variable to t. {"jobid": "3", "history": "Interactive.0", "point": 25, "testname": "ELEC_401_OpAmp_pmos_sweep_1"}
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var vsg = "1.2"
+\o 
+\o *Info*    Netlist Directory =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/25/ELEC_401_OpAmp_pmos_sweep_1/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /ubc/ece/home/ugrads/d/duyanh37/simulation/ELEC_401_OpAmp/pmos_sweep/maestro/results/maestro/Interactive.0/25/ELEC_401_OpAmp_pmos_sweep_1
+\o 
+\o Reusing AHDL Data dir
+\o generate netlist...
+\o Ignoring netlist creation since ignoreDesignChangesDuringRun is set to true
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o [2026-12-20 14:47:34.636 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Current memory used: 904.2969 MBytes, peak memory used: 904.2969 MBytes {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "testname": "ELEC_401_OpAmp_pmos_sweep_1", "point": 25, "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o [2026-12-20 14:47:34.637 -0700] [INFO] [cadence.virtuoso.ade.services.netlister] - Finished netlisting {"jobid": "3", "history": "Interactive.0", "point": 25, "testname": "ELEC_401_OpAmp_pmos_sweep_1", "event": "finish", "category": "point-netlist"}
+\o [2026-12-20 14:52:36.199 -0700] [PROCESS] [cadence.virtuoso.ade.services.netlister] - Netlist Service process exits. {"jobid": "3", "hostname": "ssh-soc.ece.ubc.ca", "processid": 2485609, "history": "Interactive.0", "logfile": "/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/Service3.log"}
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables30".
+\o To save future changes, copy variables to cellView before exiting.
+\# Lic Summary:
+\# [14:52:37.262579] Cdslmd servers:6055@cadconnect.ece.ubc.ca:7055@cadconnect.ece.ubc.ca
+\# [14:52:37.262601] Feature usage summary:
+\# Memory report: on exit            536 MB, process size 2,517 MB at UTC 2026.12.20 21:52:37.262
+\# Memory report: peak usage         544 MB, process size 2,525 MB

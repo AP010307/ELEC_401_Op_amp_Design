@@ -1,0 +1,4 @@
+INCLUDE tech.lib
+DEFINE ELEC_401_Project /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_Project
+DEFINE ELEC_401_OpAmp /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp
+DEFINE nmos_sweep /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/nmos_sweep

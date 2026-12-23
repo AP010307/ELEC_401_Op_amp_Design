@@ -1,0 +1,3 @@
+Test,Name,Type,Output,EvalType,Plot,PlotTarget,Save,Spec
+ELEC_401_OpAmp_nmos_sweep_1,,expr,,point,t,,,
+ELEC_401_OpAmp_nmos_sweep_1,/,oppoint,,point,t,,t,

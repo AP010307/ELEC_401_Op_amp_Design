@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      duyanh37
+HostName                       ssh-soc.ece.ubc.ca
+ProcessIdentifier              2743054
+ProcessCreationTime_UTC        1797890790
+ProcessCreationTime_Readable   Mon Dec 21 15:06:30 2026 MST
+AppIdentifier                  /CMC/tools/cadence/IC23.10.140_lnx86/tools.lnx86/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       lock for logging service log file
+FilePathUsedToEditLock         /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/LoggingService9.log
+TimeEditLocked                 Mon Dec 21 17:52:31 2026 MST

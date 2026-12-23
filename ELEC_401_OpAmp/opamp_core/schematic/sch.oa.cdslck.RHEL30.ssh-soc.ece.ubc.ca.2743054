@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      duyanh37
+HostName                       ssh-soc.ece.ubc.ca
+ProcessIdentifier              2743054
+ProcessCreationTime_UTC        1797890795
+ProcessCreationTime_Readable   Mon Dec 21 15:06:35 2026 MST
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/ELEC_401_OpAmp/opamp_core/schematic/sch.oa.cdslck
+TimeEditLocked                 Mon Dec 21 17:33:37 2026 MST

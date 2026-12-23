@@ -1,0 +1,77 @@
+\# Program start time:     UTC 2026.12.18 04:56:39.351
+\# Local time: PST (UTC-07:00) 2026.12.17 21:56:39.351
+\o Program:		@(#)$CDS: viva version IC23.1-64b 04/22/2025 22:38 (cpgbld17) $
+\o Hierarchy:		/ubc/ece/data/cmc2/tools/cadence/IC23.10.140_lnx86/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC23.1-64b.ISR14.32  (64-bit addresses)
+\# Command line:	/CMC/tools/cadence/IC23.10.140_lnx86/tools.lnx86/dfII/bin/64bit/viva -brokerAddress ssh-soc.ece.ubc.ca:35457 -tag 0645bbcc917a38a180eda7ded60b358b -axlsession fnxSession3 -libCellView ELEC_401_OpAmp:pmos_sweep:maestro -adeService distributedPlot -noautostart -distributedPlot 1 -log /ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project/logs_duyanh37/logs0/distributedPlot.0.log -no-ciw -nocdsinit -viva-service 000143E78B008E70EF2803E3E662FC18BC4D71EAD85DCF31D2257DA19F429F28CF2239FED24DC437867E66E3A12FFC06BC4D66E38F1FFC06BC4D0DC7321A4103D76900001DFF
+\# Host name (type):	ssh-soc.ece.ubc.ca (x86_64)
+\# Operating system:	Linux 4.18.0-553.186.1.el8_10.x86_64 #1 SMP Wed Nov 11 17:21:17 EST 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:381.0 (1540x941)
+\# Available geometry:			TL(0:27) BR(1539:940)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 70000000)
+\# X resource pool:	base 0x2e00000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        103 MB
+\# Available memory:	    104,285 MB
+\# System memory:	    129,927 MB
+\# Maximum memory size:	    129,882 MB
+\# Max mem available:	    104,343 MB
+\# Initial memory used:	         58 MB
+\#        process size:	        602 MB
+\# Thread usage limits (effective/default):	maxthreads 257329/257329 maxload 16.00/16.00
+\# Qt version:		5.15.9
+\# Window Manager:	Xfwm4
+\# User Name:		duyanh37
+\o Working Directory:	ssh-soc.ece.ubc.ca:/ubc/ece/home/ugrads/d/duyanh37/ELEC_401_Project
+\# Process Id:		3059006
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Connecting to maeBroker at port: 'ssh-soc.ece.ubc.ca:35457'
+\o Loading ams.cxt 
+\o Loading viva.cxt 
+\o Loading auCore.cxt 
+\o INFO (ELI-00333) License program mode is Virtuoso.
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.74s.
+\p > 
+\o Loading dal.cxt 
+\o Loading awv.cxt 
+\o Distributed Plot: Initializing Distributed Plot service.
+\# Memory report: using         220 MB, process size 1,256 MB at UTC 2026.12.18 04:56:43.397
+\a hiSetCurrentWindow(window(2))
+\r t
+\a _vivaUtilBringVivaUp()
+\r false
+\a _deUpdateWindowMenu('__vvWindowMenu2 2)
+\r t
+\# Available memory:        104,259 MB at UTC 2026.12.18 04:56:50.570
+\# Memory report: Maximum memory size now 104,503 MB at UTC 2026.12.18 04:56:50.570
+\# Thread usage report: 10 active threads, active load 1.40 at UTC 2026.12.18 04:56:50.570
+\a hiResizeWindow(swindow(1) list(371:-283 1371:517))
+\r t
+\a hiResizeWindow(swindow(1) list(351:5 1351:805))
+\r t
+\a _deUpdateWindowMenu('__vvWindowMenu2 2)
+\r t
+\a hiCloseWindow(swindow(1))
+\r t
+\a exit()
+\o 
+\# Memory report: on exit            243 MB, process size 1,467 MB at UTC 2026.12.18 05:00:34.243
+\# Memory report: peak usage         245 MB, process size 1,475 MB
